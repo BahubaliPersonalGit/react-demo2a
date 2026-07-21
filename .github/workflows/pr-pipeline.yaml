@@ -17,9 +17,10 @@ jobs:
         with:
           node-version: "24"
           cache: npm
+          cache-dependency-path: package.json
 
       - name: Install all the dependencies
-        run: npm ci
+        run: npm install
 
       - name: Run linting on the code
         run: npm run lint
